@@ -26,7 +26,7 @@ img{display:block}
 /* ── Navigation ── */
 .m-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px;padding:0 var(--gut);background:rgba(246,241,230,.94);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s ease}
 .m-mark{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}
-.m-mark span{font-family:'Instrument Serif',var(--display);font-size:27px;line-height:1;letter-spacing:-.01em;color:var(--ink)}
+.m-mark span{font-family:'Manrope Variable','Manrope',var(--body);font-weight:500;font-size:25px;line-height:1;letter-spacing:-.012em;color:var(--ink)}
 .m-nav-l{position:relative;list-style:none;display:flex;gap:4px}
 .m-nav-l a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:16px;font-weight:500;text-decoration:none;color:var(--muted);transition:color .15s ease,background-color .15s ease}
 .m-nav-l a[aria-current="page"]{color:var(--ink);font-weight:700}
@@ -384,7 +384,7 @@ img{display:block}
 .m-foot{margin-top:24px;padding:48px var(--gut) 32px;background:var(--forest-2);color:rgba(255,255,255,.82)}
 .m-foot-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px}
 .m-foot .m-mark span{color:#fff}
-.m-foot .m-mark img{filter:brightness(1.6) saturate(.5)}
+.m-foot .m-mark img{filter:invert(1) brightness(1.15)}   /* the mark is dark; the footer is dark */
 .m-foot-tag{margin:14px 0 8px;font-family:var(--display);font-size:24px;line-height:1.2;color:#fff}
 .m-foot-brand > p:last-child{max-width:46ch;font-size:15px;line-height:1.55}
 .m-foot-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px}
@@ -403,7 +403,7 @@ img{display:block}
 @media(max-width:700px){
   body{font-size:16.5px}
   .m-nav{height:60px;gap:8px}
-  .m-mark span{font-size:23px}
+  .m-mark span{font-size:22px}
   .m-mark img{width:24px;height:24px}
   .m-nav-l a{padding:0 9px;font-size:15px}
   .m-ph{padding:28px var(--gut) 24px}

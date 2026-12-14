@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 202" width="228" height="202" role="img" aria-label="CureAid logo mark">
+  <defs>
+    <linearGradient id="cureaid-g" gradientUnits="userSpaceOnUse" x1="63" y1="63" x2="228" y2="202">
+      <stop offset="0" stop-color="#5d5e5b"/>
+      <stop offset="1" stop-color="#989692"/>
+    </linearGradient>
+  </defs>
+  <path fill="#323230" d="M0 0H228V36H0Z M0 0H36V202H0Z"/>
+  <path fill="url(#cureaid-g)" d="M63 63H172V98H63Z M193 63H228V167H193Z M63 63H98V167H63Z M138 98H172V141H138Z M121 112H172V141H121Z M63 167H228V202H63Z"/>
+</svg>

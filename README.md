@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo/cureaid-logo.png" alt="CureAid" width="420"></p>
+
 # CureAid evaluation build
 
 **CureAid is a student project.** This is a website made by a student, not a company, a healthcare provider or a professional service.
@@ -17,3 +19,6 @@ npm run preview    # http://localhost:4174/
 ## Contents
 `src/` the application · `data/demo/` the fictional programs · `scripts/demo/` builds the fictional dataset · `tests/` unit and browser tests.
 This repository contains no real program data.
+
+## Logo and font
+The logo mark is in `docs/logo/cureaid-mark.svg` (and `public/CureAid Logo.svg`); the full logo is `docs/logo/cureaid-logo.png`. The wordmark font is Manrope (SIL Open Font License, copy in `docs/MANROPE-OFL.txt`), self-hosted so the site makes no outside requests.

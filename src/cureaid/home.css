@@ -9,7 +9,7 @@
 /* Navigation */
 .ca-nav{position:relative;z-index:40;display:flex;align-items:center;gap:40px;padding:22px clamp(16px,4vw,56px)}
 .ca-mark{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}
-.ca-mark span{font-family:'Instrument Serif',var(--display);font-size:26px;letter-spacing:-.01em}
+.ca-mark span{font-family:'Manrope Variable','Manrope',var(--body);font-weight:500;font-size:25px;letter-spacing:-.012em}
 .ca-links{display:flex;gap:4px;margin-left:auto}
 .ca-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;font-size:15px;text-decoration:none;color:var(--muted);transition:color .15s ease,background-color .15s ease}
 @media(hover:hover){.ca-links a:hover{color:var(--ink);background:rgba(28,35,32,.05)}}

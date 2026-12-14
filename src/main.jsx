@@ -1,5 +1,5 @@
 import "@fontsource-variable/atkinson-hyperlegible-next/index.css";   // self-hosted (OFL); no request to Google
-import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource-variable/manrope/index.css";   // wordmark font (self-hosted, OFL)
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'

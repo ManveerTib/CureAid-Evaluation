@@ -72,7 +72,7 @@ export function Disclosure({ summary, children, defaultOpen = false, className =
 export function Wordmark({ go, compact }) {
   return (
     <a className="m-mark" {...linkTo(go, "home")} aria-label={`${BRAND} home`}>
-      <img src={`${import.meta.env.BASE_URL}CureAid_Logo.png`} alt="" width="28" height="28" />{!compact && <span translate="no">{BRAND}</span>}
+      <img src={`${import.meta.env.BASE_URL}CureAid_Logo.png`} alt="" width="32" height="28" />{!compact && <span translate="no">{BRAND}</span>}
     </a>
   );
 }
