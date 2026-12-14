@@ -1,0 +1,11 @@
+{
+  "year": 2026,
+  "published": "2026-01-15",
+  "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+  "note": "Read from the ASPE page on 2026-12-12. The page text does not state the publication date; 2026-01-15 comes from the Federal Register link path (FR-2026-01-15) on that page and was not independently confirmed.",
+  "regions": {
+    "contiguous": { "sizes": [15960, 21640, 27320, 33000, 38680, 44360, 50040, 55720], "perAdditional": 5680 },
+    "AK": { "sizes": [19950, 27050, 34150, 41250, 48350, 55450, 62550, 69650], "perAdditional": 7100 },
+    "HI": { "sizes": [18360, 24890, 31420, 37950, 44480, 51010, 57540, 64070], "perAdditional": 6530 }
+  }
+}

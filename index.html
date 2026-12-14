@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CureAid: A clearer path to care</title>
+    <meta name="description" content="CureAid helps you find drugmaker assistance programs for expensive medications, see whether one may apply to you, and take the next step. Free for patients." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CureAid" />
+    <meta property="og:title" content="CureAid: A clearer path to care" />
+    <meta property="og:description" content="Find drugmaker assistance programs for expensive medications, see whether one may apply to you, and take the next step. Free, no account needed." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#F6F1E6" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CureAid" />
+    <style>
+      html, body, #root {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      /* clip, not hidden: hidden turns body into a scroll container and breaks position:sticky */
+      #root { overflow-x: clip; }
+      body { background: #F6F1E6; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

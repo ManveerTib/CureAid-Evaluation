@@ -1,0 +1,1401 @@
+{
+  "demo": true,
+  "programs": [
+    {
+      "id": "zentrava-copay-card",
+      "legacyIds": [
+        9001
+      ],
+      "name": "Zentrava Copay Card (fictional)",
+      "sponsor": {
+        "id": "org-fictional-pharma-a",
+        "name": "Fictional Pharma A (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "copay_card"
+      ],
+      "medications": [
+        {
+          "brand": "Zentrava",
+          "generic": "zentravimab",
+          "conditions": [
+            "Plaque Psoriasis",
+            "Psoriatic Arthritis"
+          ],
+          "legacyId": 9001
+        }
+      ],
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis"
+      ],
+      "specialty": "Dermatology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial"
+          ],
+          "excludes": [
+            "medicare",
+            "medicaid",
+            "other_government"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "none",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "$10/month",
+        "cap": "up to $6,000 per year",
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0101",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "zentrava-assistance-program",
+      "legacyIds": [
+        9002
+      ],
+      "name": "Zentrava Patient Assistance Program (fictional)",
+      "sponsor": {
+        "id": "org-fictional-pharma-a",
+        "name": "Fictional Pharma A (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "manufacturer_pap"
+      ],
+      "medications": [
+        {
+          "brand": "Zentrava",
+          "generic": "zentravimab",
+          "conditions": [
+            "Plaque Psoriasis",
+            "Psoriatic Arthritis"
+          ],
+          "legacyId": 9002
+        }
+      ],
+      "conditions": [
+        "Plaque Psoriasis",
+        "Psoriatic Arthritis"
+      ],
+      "specialty": "Dermatology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "uninsured",
+            "underinsured",
+            "medicare"
+          ],
+          "excludes": [
+            "medicaid"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 400,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "Free",
+        "cap": null,
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "waitlist",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0102",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "brevinex-savings-program",
+      "legacyIds": [
+        9003
+      ],
+      "name": "Brevinex Savings Program (fictional)",
+      "sponsor": {
+        "id": "org-fictional-pharma-b",
+        "name": "Fictional Pharma B (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "copay_card"
+      ],
+      "medications": [
+        {
+          "brand": "Brevinex",
+          "generic": "brevinexib",
+          "conditions": [
+            "Rheumatoid Arthritis"
+          ],
+          "legacyId": 9003
+        }
+      ],
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "specialty": "Rheumatology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial"
+          ],
+          "excludes": [
+            "medicare",
+            "medicaid",
+            "other_government"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "none",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "$5/month",
+        "cap": "up to $4,000 per year",
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "closed",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0103",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "brevinex-hope-fund",
+      "legacyIds": [
+        9004
+      ],
+      "name": "Hope Fund for Rheumatoid Arthritis (fictional)",
+      "sponsor": {
+        "id": "org-fictional-hope-foundation",
+        "name": "Fictional Hope Foundation (not a real charity)",
+        "type": "foundation"
+      },
+      "categories": [
+        "foundation_grant"
+      ],
+      "medications": [],
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "specialty": "Rheumatology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial",
+            "medicare",
+            "uninsured",
+            "underinsured"
+          ],
+          "excludes": [
+            "medicaid"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 500,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0104",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "calmorid-copay-card",
+      "legacyIds": [
+        9005
+      ],
+      "name": "Calmorid Copay Card (fictional)",
+      "sponsor": {
+        "id": "org-fictional-pharma-c",
+        "name": "Fictional Pharma C (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "copay_card"
+      ],
+      "medications": [
+        {
+          "brand": "Calmorid",
+          "generic": "calmoridol",
+          "conditions": [
+            "Asthma"
+          ],
+          "legacyId": 9005
+        }
+      ],
+      "conditions": [
+        "Asthma"
+      ],
+      "specialty": "Pulmonology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial"
+          ],
+          "excludes": [
+            "medicare",
+            "medicaid",
+            "other_government"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "none",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "$15/month",
+        "cap": null,
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "unknown",
+        "checkedAt": null,
+        "source": null
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0105",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "calmorid-free-medication",
+      "legacyIds": [
+        9006
+      ],
+      "name": "Calmorid Free Medication Program (fictional)",
+      "sponsor": {
+        "id": "org-fictional-pharma-c",
+        "name": "Fictional Pharma C (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "manufacturer_pap"
+      ],
+      "medications": [
+        {
+          "brand": "Calmorid",
+          "generic": "calmoridol",
+          "conditions": [
+            "Asthma"
+          ],
+          "legacyId": 9006
+        }
+      ],
+      "conditions": [
+        "Asthma"
+      ],
+      "specialty": "Pulmonology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "uninsured",
+            "underinsured"
+          ],
+          "excludes": [
+            "medicare",
+            "medicaid",
+            "other_government"
+          ],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "absolute",
+          "fplPercent": null,
+          "annualMax": 45000,
+          "householdBased": false,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "Free",
+        "cap": null,
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0106",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "northeast-rx-help",
+      "legacyIds": [
+        9007
+      ],
+      "name": "Northeast Rx Help (fictional state program)",
+      "sponsor": {
+        "id": "org-fictional-northeast-rx",
+        "name": "Fictional Northeast Rx Help (not a real state program)",
+        "type": "government"
+      },
+      "categories": [
+        "state_resource"
+      ],
+      "medications": [],
+      "conditions": [
+        "Rheumatoid Arthritis",
+        "Plaque Psoriasis",
+        "Asthma",
+        "Heart Failure"
+      ],
+      "geography": {
+        "scope": "state",
+        "states": [
+          "NY",
+          "NJ",
+          "PA"
+        ],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "medicare",
+            "uninsured",
+            "underinsured"
+          ],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 300,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0107",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "lone-star-rx-fund",
+      "legacyIds": [
+        9008
+      ],
+      "name": "Lone Star Rx Fund (fictional, Texas only)",
+      "sponsor": {
+        "id": "org-fictional-lone-star-fund",
+        "name": "Fictional Lone Star Fund (not a real fund)",
+        "type": "nonprofit"
+      },
+      "categories": [
+        "state_resource"
+      ],
+      "medications": [],
+      "conditions": [
+        "Asthma",
+        "Heart Failure"
+      ],
+      "geography": {
+        "scope": "state",
+        "states": [
+          "TX"
+        ],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "uninsured",
+            "underinsured"
+          ],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 250,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0108",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "ridewell-treatment-travel",
+      "legacyIds": [
+        9009
+      ],
+      "name": "RideWell Treatment Travel (fictional)",
+      "sponsor": {
+        "id": "org-fictional-ridewell",
+        "name": "Fictional RideWell (not a real nonprofit)",
+        "type": "nonprofit"
+      },
+      "categories": [
+        "transportation"
+      ],
+      "medications": [],
+      "conditions": [],
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "none",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0109",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "hearthside-treatment-lodging",
+      "legacyIds": [
+        9010
+      ],
+      "name": "Hearthside Treatment Lodging (fictional)",
+      "sponsor": {
+        "id": "org-fictional-hearthside",
+        "name": "Fictional Hearthside House (not a real nonprofit)",
+        "type": "nonprofit"
+      },
+      "categories": [
+        "lodging"
+      ],
+      "medications": [],
+      "conditions": [],
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "none",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "unknown",
+        "checkedAt": null,
+        "source": null
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0110",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "premium-helper",
+      "legacyIds": [
+        9011
+      ],
+      "name": "Premium Helper (fictional insurance premium help)",
+      "sponsor": {
+        "id": "org-fictional-premium-helper",
+        "name": "Fictional Premium Helper (not a real nonprofit)",
+        "type": "nonprofit"
+      },
+      "categories": [
+        "premium_assistance"
+      ],
+      "medications": [],
+      "conditions": [],
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial",
+            "medicare"
+          ],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 200,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "unknown",
+        "checkedAt": null,
+        "source": null
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0111",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "dolvera-bridge-supply",
+      "legacyIds": [
+        9012
+      ],
+      "name": "Dolvera Bridge Supply (fictional, terms not filled in)",
+      "sponsor": {
+        "id": "org-fictional-pharma-d",
+        "name": "Fictional Pharma D (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "bridge_supply"
+      ],
+      "medications": [
+        {
+          "brand": "Dolvera",
+          "generic": "dolveramab",
+          "conditions": [
+            "Migraine"
+          ],
+          "legacyId": 9012
+        }
+      ],
+      "conditions": [
+        "Migraine"
+      ],
+      "specialty": "Neurology",
+      "geography": {
+        "scope": "unknown",
+        "states": [],
+        "territories": null,
+        "status": "unknown",
+        "evidence": null,
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [],
+          "excludes": [],
+          "status": "unknown",
+          "evidence": null,
+          "source": null
+        },
+        "income": {
+          "type": "unknown",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "unknown",
+          "evidence": null,
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "unknown",
+        "checkedAt": null,
+        "source": null
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0112",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "nexapril-support-program",
+      "legacyIds": [
+        9013
+      ],
+      "name": "Nexapril Support Program (fictional, terms not filled in)",
+      "sponsor": {
+        "id": "org-fictional-pharma-d",
+        "name": "Fictional Pharma D (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "other"
+      ],
+      "medications": [
+        {
+          "brand": "Nexapril",
+          "generic": "nexaprilast",
+          "conditions": [
+            "Heart Failure"
+          ],
+          "legacyId": 9013
+        }
+      ],
+      "conditions": [
+        "Heart Failure"
+      ],
+      "specialty": "Cardiology",
+      "geography": {
+        "scope": "unknown",
+        "states": [],
+        "territories": null,
+        "status": "unknown",
+        "evidence": null,
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [],
+          "excludes": [],
+          "status": "unknown",
+          "evidence": null,
+          "source": null
+        },
+        "income": {
+          "type": "unknown",
+          "fplPercent": null,
+          "annualMax": null,
+          "householdBased": null,
+          "status": "unknown",
+          "evidence": null,
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": null,
+        "cap": null,
+        "status": "unknown"
+      },
+      "funding": {
+        "status": "unknown",
+        "checkedAt": null,
+        "source": null
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0113",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    },
+    {
+      "id": "gut-health-access",
+      "legacyIds": [
+        9014,
+        9015
+      ],
+      "name": "Gut Health Access (fictional, one program for two medications)",
+      "sponsor": {
+        "id": "org-fictional-pharma-e",
+        "name": "Fictional Pharma E (not a real company)",
+        "type": "manufacturer"
+      },
+      "categories": [
+        "manufacturer_pap"
+      ],
+      "medications": [
+        {
+          "brand": "Veltrix",
+          "generic": "veltrixamab",
+          "conditions": [
+            "Crohn's Disease"
+          ],
+          "legacyId": 9014,
+          "rules": {
+            "income": {
+              "type": "fpl_percent",
+              "fplPercent": 300,
+              "annualMax": null,
+              "householdBased": true,
+              "status": "extracted",
+              "evidence": "Fictional demonstration value",
+              "source": null
+            }
+          }
+        },
+        {
+          "brand": "Orliva",
+          "generic": "orlivamab",
+          "conditions": [
+            "Ulcerative Colitis"
+          ],
+          "legacyId": 9015,
+          "rules": {
+            "income": {
+              "type": "fpl_percent",
+              "fplPercent": 400,
+              "annualMax": null,
+              "householdBased": true,
+              "status": "extracted",
+              "evidence": "Fictional demonstration value",
+              "source": null
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "Crohn's Disease",
+        "Ulcerative Colitis"
+      ],
+      "specialty": "Gastroenterology",
+      "geography": {
+        "scope": "us",
+        "states": [],
+        "territories": null,
+        "status": "extracted",
+        "evidence": "Fictional demonstration value",
+        "source": null
+      },
+      "rules": {
+        "insurance": {
+          "accepts": [
+            "commercial",
+            "uninsured"
+          ],
+          "excludes": [],
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "income": {
+          "type": "fpl_percent",
+          "fplPercent": 300,
+          "annualMax": null,
+          "householdBased": true,
+          "status": "extracted",
+          "evidence": "Fictional demonstration value",
+          "source": null
+        },
+        "exclusions": []
+      },
+      "assistance": {
+        "summary": null,
+        "published": "$0",
+        "cap": null,
+        "status": "official",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "funding": {
+        "status": "open",
+        "checkedAt": "2026-12-13",
+        "source": "https://example.invalid/fictional-demo-record"
+      },
+      "application": {
+        "url": null,
+        "copayUrl": null,
+        "rootUrl": null,
+        "phone": "1-800-555-0114",
+        "hours": "Mon-Fri 9am-5pm ET (fictional)",
+        "steps": [],
+        "stepsStatus": "template",
+        "documents": [],
+        "phoneStatus": "matches_official",
+        "hoursStatus": "matches_official"
+      },
+      "provenance": {
+        "sources": [],
+        "lastAutomatedCheck": null,
+        "lastLinkStatus": "unchecked",
+        "lastLinkCheck": null,
+        "lastDetectedChange": null,
+        "lastSubstantiveVerification": null,
+        "verificationMethod": "automated-extraction",
+        "confidence": "low",
+        "dataVersion": "0.0.1"
+      },
+      "history": [
+        {
+          "date": "2026-12-13",
+          "change": "Fictional demonstration record. Not real, not verified, not for real decisions.",
+          "by": "scripts/demo/build-demo-data.mjs"
+        }
+      ]
+    }
+  ]
+}
